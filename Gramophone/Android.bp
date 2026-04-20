@@ -1,0 +1,16 @@
+android_app_import {
+    name: "Gramophone",
+    apk: "Gramophone.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: [
+        "Twelve", 
+        "Music", 
+        "Eleven",
+    ],
+    filename: "Gramophone.apk",
+}

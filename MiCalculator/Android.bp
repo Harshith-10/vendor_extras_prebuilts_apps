@@ -1,0 +1,17 @@
+android_app_import {
+    name: "MiCalculator",
+    apk: "MiCalculator.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: [
+        "ExactCalculator",
+        "Calculator",
+        "CalculatorGoogle",
+        "PrebuiltCalculatorGoogle",
+    ],
+    filename: "MiCalculator.apk",
+}

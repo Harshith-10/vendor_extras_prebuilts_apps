@@ -1,0 +1,11 @@
+android_app_import {
+    name: "LocalSend",
+    apk: "LocalSend.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true, 
+    dex_preopt: {
+        enabled: false,
+    },
+    filename: "LocalSend.apk",
+}

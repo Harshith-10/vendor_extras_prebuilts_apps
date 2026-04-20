@@ -1,0 +1,11 @@
+android_app_import {
+    name: "ZArchiver",
+    apk: "ZArchiver.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true, 
+    dex_preopt: {
+        enabled: false,
+    },
+    filename: "ZArchiver.apk",
+}

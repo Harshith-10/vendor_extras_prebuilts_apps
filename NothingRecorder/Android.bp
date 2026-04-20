@@ -1,0 +1,17 @@
+android_app_import {
+    name: "NothingRecorder",
+    apk: "NothingRecorder.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: [
+        "Recorder",
+        "SoundRecorder",
+        "GoogleRecorderPrebuilt",
+        "RecorderGooglePrebuilt",
+    ],
+    filename: "NothingRecorder.apk",
+}
